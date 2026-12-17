@@ -1,0 +1,128 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 5208 >>
+stream
+0.08 0.18 0.27 rg BT /F 18 Tf 25 564 Td (shoe_shop   /   ER diagram) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 515 565 Td (PK   Primary key       FK   Foreign key       1 : N   One to many) Tj ET
+0.65 0.73 0.8 RG 1 1 1 rg 25 477 152 58 re B
+0.06 0.24 0.34 rg 25 513 152 22 re f
+1 1 1 rg BT /F 12 Tf 34 520 Td (categories) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 34 499 Td (PK   id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 34 483 Td (name) Tj ET
+0.65 0.73 0.8 RG 1 1 1 rg 237 461 152 74 re B
+0.06 0.24 0.34 rg 237 513 152 22 re f
+1 1 1 rg BT /F 12 Tf 246 520 Td (subcategories) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 246 499 Td (PK   id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 246 483 Td (name) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 246 467 Td (FK   category_id) Tj ET
+0.65 0.73 0.8 RG 1 1 1 rg 237 344 152 58 re B
+0.06 0.24 0.34 rg 237 380 152 22 re f
+1 1 1 rg BT /F 12 Tf 246 387 Td (manufacturers) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 246 366 Td (PK   id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 246 350 Td (name) Tj ET
+0.65 0.73 0.8 RG 1 1 1 rg 449 381 152 154 re B
+0.06 0.24 0.34 rg 449 513 152 22 re f
+1 1 1 rg BT /F 12 Tf 458 520 Td (products) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 499 Td (PK   id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 483 Td (name) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 467 Td (FK   subcategory_id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 451 Td (FK   manufacturer_id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 435 Td (description) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 419 Td (composition) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 403 Td (image) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 387 Td (price) Tj ET
+0.65 0.73 0.8 RG 1 1 1 rg 449 286 152 58 re B
+0.06 0.24 0.34 rg 449 322 152 22 re f
+1 1 1 rg BT /F 12 Tf 458 329 Td (sizes) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 308 Td (PK   id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 292 Td (size) Tj ET
+0.65 0.73 0.8 RG 1 1 1 rg 661 355 152 90 re B
+0.06 0.24 0.34 rg 661 423 152 22 re f
+1 1 1 rg BT /F 12 Tf 670 430 Td (stock_items) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 670 409 Td (PK   id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 670 393 Td (FK   product_id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 670 377 Td (FK   size_id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 670 361 Td (stock) Tj ET
+0.65 0.73 0.8 RG 1 1 1 rg 25 175 152 58 re B
+0.06 0.24 0.34 rg 25 211 152 22 re f
+1 1 1 rg BT /F 12 Tf 34 218 Td (roles) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 34 197 Td (PK   id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 34 181 Td (name) Tj ET
+0.65 0.73 0.8 RG 1 1 1 rg 237 111 152 122 re B
+0.06 0.24 0.34 rg 237 211 152 22 re f
+1 1 1 rg BT /F 12 Tf 246 218 Td (users) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 246 197 Td (PK   id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 246 181 Td (last_name) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 246 165 Td (first_name) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 246 149 Td (middle_name) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 246 133 Td (login) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 246 117 Td (FK   role_id) Tj ET
+0.65 0.73 0.8 RG 1 1 1 rg 449 159 152 74 re B
+0.06 0.24 0.34 rg 449 211 152 22 re f
+1 1 1 rg BT /F 12 Tf 458 218 Td (orders) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 197 Td (PK   id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 181 Td (FK   user_id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 458 165 Td (order_date) Tj ET
+0.65 0.73 0.8 RG 1 1 1 rg 661 127 152 106 re B
+0.06 0.24 0.34 rg 661 211 152 22 re f
+1 1 1 rg BT /F 12 Tf 670 218 Td (order_items) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 670 197 Td (PK   id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 670 181 Td (FK   order_id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 670 165 Td (FK   stock_item_id) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 670 149 Td (quantity) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 670 133 Td (price) Tj ET
+0.05 0.48 0.46 RG 1.4 w 177 502 m 207 502 l 207 470 l 237 470 l S
+0.08 0.18 0.27 rg BT /F 10 Tf 181 506 Td (1) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 224 474 Td (N) Tj ET
+0.05 0.48 0.46 RG 1.4 w 389 502 m 428 502 l 428 470 l 449 470 l S
+0.08 0.18 0.27 rg BT /F 10 Tf 393 506 Td (1) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 436 474 Td (N) Tj ET
+0.05 0.48 0.46 RG 1.4 w 389 369 m 410 369 l 410 454 l 449 454 l S
+0.08 0.18 0.27 rg BT /F 10 Tf 393 373 Td (1) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 436 458 Td (N) Tj ET
+0.05 0.48 0.46 RG 1.4 w 601 502 m 621 502 l 621 396 l 661 396 l S
+0.08 0.18 0.27 rg BT /F 10 Tf 605 506 Td (1) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 648 400 Td (N) Tj ET
+0.05 0.48 0.46 RG 1.4 w 601 311 m 621 311 l 621 380 l 661 380 l S
+0.08 0.18 0.27 rg BT /F 10 Tf 605 315 Td (1) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 648 384 Td (N) Tj ET
+0.05 0.48 0.46 RG 1.4 w 177 200 m 207 200 l 207 120 l 237 120 l S
+0.08 0.18 0.27 rg BT /F 10 Tf 181 204 Td (1) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 224 124 Td (N) Tj ET
+0.05 0.48 0.46 RG 1.4 w 389 200 m 419 200 l 419 184 l 449 184 l S
+0.08 0.18 0.27 rg BT /F 10 Tf 393 204 Td (1) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 436 188 Td (N) Tj ET
+0.05 0.48 0.46 RG 1.4 w 601 200 m 620 200 l 620 184 l 661 184 l S
+0.08 0.18 0.27 rg BT /F 10 Tf 605 204 Td (1) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 648 188 Td (N) Tj ET
+0.05 0.48 0.46 RG 1.4 w 813 412 m 834 412 l 834 168 l 813 168 l S
+0.08 0.18 0.27 rg BT /F 10 Tf 803 416 Td (1) Tj ET
+0.08 0.18 0.27 rg BT /F 10 Tf 817 172 Td (N) Tj ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000240 00000 n 
+0000005500 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+5570
+%%EOF

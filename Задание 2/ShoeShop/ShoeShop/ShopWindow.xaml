@@ -1,0 +1,83 @@
+﻿<Window x:Class="ShoeShop.ShopWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Чудо Обувь — Каталог" Icon="Images/Чудо Обувь.ico"
+ Width="1090" Height="750" MinWidth="830" MinHeight="480"
+ FontFamily="Calibri" FontSize="16" Foreground="#173634" WindowStartupLocation="CenterScreen">
+ <DockPanel>
+  <Border DockPanel.Dock="Top" Background="#D2F6E7" Padding="22,12">
+   <DockPanel>
+    <Image Source="Images/Чудо Обувь.png" Width="56" Height="56"/>
+    <TextBlock Text="Чудо Обувь" FontSize="26" FontWeight="Bold" VerticalAlignment="Center" Margin="14,0"/>
+    <Button DockPanel.Dock="Right" Content="Выйти" Click="Logout" Background="White"/>
+    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Right" Margin="0,0,15,0">
+     <TextBlock x:Name="Person" FontWeight="Bold"/>
+     <TextBlock x:Name="Role" TextAlignment="Right"/>
+    </StackPanel>
+   </DockPanel>
+  </Border>
+  <DockPanel DockPanel.Dock="Top" Margin="22,14,22,10">
+   <Button DockPanel.Dock="Right" x:Name="Basket" Click="CartClick" Background="#70B2AF"/>
+   <Button DockPanel.Dock="Right" x:Name="History" Content="Заказы" Click="OrdersClick"/>
+   <Button DockPanel.Dock="Right" Content="Обновить" Click="RefreshClick" Background="White"/>
+   <TextBlock x:Name="Count" FontSize="24" FontWeight="Bold" VerticalAlignment="Center"/>
+  </DockPanel>
+  <Grid DockPanel.Dock="Top" x:Name="Filters" Margin="24,0,24,16">
+   <Grid.ColumnDefinitions>
+    <ColumnDefinition Width="2*"/><ColumnDefinition/><ColumnDefinition/>
+   </Grid.ColumnDefinitions>
+   <StackPanel Margin="0,0,14,0">
+    <TextBlock Text="Поиск по названию и описанию"/>
+    <TextBox x:Name="Search" Padding="8,5" TextChanged="Filter"/>
+   </StackPanel>
+   <StackPanel Grid.Column="1" Margin="0,0,14,0">
+    <TextBlock Text="Категория"/>
+    <ComboBox x:Name="Category" Padding="8,5" SelectionChanged="Filter"/>
+   </StackPanel>
+   <StackPanel Grid.Column="2">
+    <TextBlock Text="Сортировка"/>
+    <ComboBox x:Name="Sort" Padding="8,5" SelectionChanged="Filter">
+     <ComboBoxItem Content="По умолчанию"/><ComboBoxItem Content="Сначала дешевле"/><ComboBoxItem Content="Сначала дороже"/>
+    </ComboBox>
+   </StackPanel>
+  </Grid>
+  <ListBox x:Name="Catalog" BorderThickness="0" Margin="18,0,12,16"
+           HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+   <ListBox.ItemTemplate>
+    <DataTemplate>
+     <Button Click="Details" HorizontalContentAlignment="Stretch" Padding="0" BorderThickness="0" Margin="0,0,0,6">
+      <Border BorderBrush="#A9CFC8" BorderThickness="1" Padding="12">
+       <Border.Style>
+        <Style TargetType="Border">
+         <Setter Property="Background" Value="White"/>
+         <Style.Triggers>
+          <DataTrigger Binding="{Binding Low}" Value="True"><Setter Property="Background" Value="#ff8080"/></DataTrigger>
+         </Style.Triggers>
+        </Style>
+       </Border.Style>
+       <Grid>
+        <Grid.ColumnDefinitions><ColumnDefinition Width="145"/><ColumnDefinition/><ColumnDefinition Width="165"/></Grid.ColumnDefinitions>
+        <Image Source="{Binding ImagePath}" Height="126" Width="126"/>
+        <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="12,0">
+         <TextBlock Text="{Binding Category}" Foreground="#234B48"/>
+         <TextBlock Text="{Binding Name}" FontSize="19" FontWeight="Bold" TextWrapping="Wrap" Margin="0,4"/>
+         <TextBlock Text="{Binding Maker}" FontWeight="SemiBold"/>
+         <TextBlock Text="{Binding Material}" TextWrapping="Wrap"/>
+        </StackPanel>
+        <StackPanel Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Right">
+         <TextBlock Text="−25 %" HorizontalAlignment="Right" Background="#D2F6E7" Padding="7,2">
+          <TextBlock.Style><Style TargetType="TextBlock"><Style.Triggers>
+           <DataTrigger Binding="{Binding Discount}" Value="False"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger>
+          </Style.Triggers></Style></TextBlock.Style>
+         </TextBlock>
+         <TextBlock Text="{Binding Cost}" FontSize="23" TextAlignment="Right" FontWeight="Bold"/>
+         <TextBlock Text="{Binding Availability}" TextAlignment="Right"/>
+        </StackPanel>
+       </Grid>
+      </Border>
+     </Button>
+    </DataTemplate>
+   </ListBox.ItemTemplate>
+  </ListBox>
+ </DockPanel>
+</Window>

@@ -1,0 +1,15 @@
+/.gia-read/
+/*.pdf
+/import_shop.sql
+/publish.cmd
+*.rar
+*.docx
+*.pdb
+database.local
+.vs/
+bin/
+obj/
+*.user
+.env
+shoe_shop_original.pdf
+/ShoeShop.bundle
